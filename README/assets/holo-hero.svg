@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360">
+
+  <defs>
+    <linearGradient id="holoBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#22d3ee;#ec4899;#a855f7" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="35%" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#34d399;#a855f7;#22d3ee" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="70%" stop-color="#34d399">
+        <animate attributeName="stop-color" values="#34d399;#ec4899;#22d3ee;#34d399" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ec4899">
+        <animate attributeName="stop-color" values="#ec4899;#a855f7;#34d399;#ec4899" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="foilSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111322"/>
+      <stop offset="100%" stop-color="#0b0c15"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="356" rx="18" fill="#090a12" stroke="#1e2235" stroke-width="1.5"/>
+
+  <!-- Left tilted collector foil card -->
+  <g transform="translate(36, 22) rotate(-1.5 145 155)">
+    <rect x="0" y="0" width="290" height="312" rx="16" fill="url(#cardBg)" stroke="url(#holoBorder)" stroke-width="3.5"/>
+    <rect x="2" y="2" width="286" height="308" rx="14" fill="url(#foilSheen)"/>
+    <text x="20" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800">Nandyala Krishna Tej</text>
+
+    <!-- Identicon art window -->
+    <rect x="20" y="48" width="250" height="148" rx="10" fill="#eef1f6"/>
+    <rect x="85.0" y="62.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="181.0" y="62.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="85.0" y="86.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="181.0" y="86.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="85.0" y="110.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="133.0" y="110.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="181.0" y="110.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="85.0" y="134.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="109.0" y="134.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="157.0" y="134.0" width="24.4" height="24.4" fill="#c05c7e"/>
+    <rect x="181.0" y="134.0" width="24.4" height="24.4" fill="#c05c7e"/>
+
+    <!-- Edition subtitle -->
+    <text x="20" y="216" fill="#7dd3fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" font-weight="600">FIRST EDITION · 5 REPOS · SINCE 2026</text>
+
+    <!-- Top 3 powers -->
+    <g transform="translate(20, 228)">
+      <rect x="0" y="0" width="16" height="16" rx="3" fill="#3178c6"/>
+      <text x="8" y="11.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="800">TS</text>
+      <text x="24" y="12.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+      <text x="250" y="12.5" text-anchor="end" fill="#a5b4fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700">36 PWR</text>
+    </g>
+    <g transform="translate(20, 254)">
+      <rect x="0" y="0" width="16" height="16" rx="3" fill="#facc15"/>
+      <text x="8" y="11.5" text-anchor="middle" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="800">JS</text>
+      <text x="24" y="12.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+      <text x="250" y="12.5" text-anchor="end" fill="#a5b4fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700">22 PWR</text>
+    </g>
+    <g transform="translate(20, 280)">
+      <rect x="0" y="0" width="16" height="16" rx="3" fill="#3b82f6"/>
+      <text x="8" y="11.5" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="800">PY</text>
+      <text x="24" y="12.5" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python</text>
+      <text x="250" y="12.5" text-anchor="end" fill="#a5b4fc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700">22 PWR</text>
+    </g>
+  </g>
+
+  <!-- Right side profile header & 2x2 stats -->
+  <g transform="translate(375, 48)">
+    <text x="0" y="16" fill="#67e8f9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" font-weight="700">COLLECTOR'S EDITION · 2026</text>
+    <text x="0" y="62" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="900">@Mr46lite</text>
+    <text x="0" y="92" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">TypeScript · JavaScript developer</text>
+
+    <!-- Stat 1: Contributions -->
+    <rect x="0" y="120" width="212" height="74" rx="12" fill="#111322" stroke="#22263e" stroke-width="1.2"/>
+    <text x="18" y="156" fill="#22d3ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">138</text>
+    <text x="18" y="178" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" font-weight="700">CONTRIBUTIONS</text>
+
+    <!-- Stat 2: Repositories -->
+    <rect x="228" y="120" width="212" height="74" rx="12" fill="#111322" stroke="#22263e" stroke-width="1.2"/>
+    <text x="246" y="156" fill="#c084fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">5</text>
+    <text x="246" y="178" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" font-weight="700">REPOSITORIES</text>
+
+    <!-- Stat 3: Languages -->
+    <rect x="0" y="210" width="212" height="74" rx="12" fill="#111322" stroke="#22263e" stroke-width="1.2"/>
+    <text x="18" y="246" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">5</text>
+    <text x="18" y="268" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" font-weight="700">LANGUAGES</text>
+
+    <!-- Stat 4: Stars -->
+    <rect x="228" y="210" width="212" height="74" rx="12" fill="#111322" stroke="#22263e" stroke-width="1.2"/>
+    <text x="246" y="246" fill="#f472b6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800">0</text>
+    <text x="246" y="268" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="1.4" font-weight="700">STARS</text>
+  </g>
+</svg>
