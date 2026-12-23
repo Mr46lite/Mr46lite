@@ -11,20 +11,20 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/ledgermind">
-        <img src="./assets/card-01.svg" alt="Card #01 — ledgermind" width="100%" />
+      <a href="https://github.com/Mr46lite/DroneX">
+        <img src="./assets/card-01.svg" alt="Card #01 — DroneX" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/DroneX_New">
-        <img src="./assets/card-02.svg" alt="Card #02 — DroneX_New" width="100%" />
+      <a href="https://github.com/Mr46lite/ledgermind">
+        <img src="./assets/card-02.svg" alt="Card #02 — ledgermind" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/DroneX_demo">
-        <img src="./assets/card-03.svg" alt="Card #03 — DroneX_demo" width="100%" />
+      <a href="https://github.com/Mr46lite/Learning-C">
+        <img src="./assets/card-03.svg" alt="Card #03 — Learning-C" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">

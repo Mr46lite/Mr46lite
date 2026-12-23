@@ -29,13 +29,12 @@
   <rect x="2" y="2" width="856" height="171" rx="16" fill="url(#cardBg)" stroke="url(#holoBorder)" stroke-width="2.5"/>
   <rect x="4" y="4" width="852" height="167" rx="14" fill="url(#foilSheen)"/>
 
-  <text x="34" y="40" fill="#67e8f9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" font-weight="700">COLLECTOR CARD</text>
-  <text x="34" y="76" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">Nandyala Krishna Tej</text>
-  <text x="34" y="106" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">A Little Developer with an enthusiasm to explore and build things while learning.</text>
-  <text x="34" y="128" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">Working on ledgermind right now.</text>
-  <text x="34" y="154" fill="#818cf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">1 follower  ·  5 repositories  ·  ★ 0 stars</text>
+  <text x="34" y="40" fill="#67e8f9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" font-weight="700">ABOUT · FOCUS</text>
+  <text x="34" y="76" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800">Krishna Tej N</text>
+  <text x="34" y="106" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">A Little Developer with an enthusiasm to explore and build things while</text>
+  <text x="34" y="128" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">learning. Currently building DroneX.</text>
+  <text x="34" y="154" fill="#818cf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">STACK · TypeScript · Python · JavaScript</text>
 
-  <!-- Right circular avatar -->
   <circle cx="758" cy="88" r="56" fill="#eef1f6" stroke="url(#holoBorder)" stroke-width="3.5"/>
   <g transform="translate(718, 52)">
     <rect x="0.0" y="0.0" width="16.4" height="16.4" fill="#c05c7e"/>
