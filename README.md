@@ -23,8 +23,8 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/Learning-C">
-        <img src="./assets/card-03.svg" alt="Card #03 — Learning-C" width="100%" />
+      <a href="https://github.com/Mr46lite/Code">
+        <img src="./assets/card-03.svg" alt="Card #03 — Code" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
