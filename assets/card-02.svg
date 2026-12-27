@@ -32,7 +32,7 @@
   <text x="26" y="36" fill="#67e8f9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.8" font-weight="700">CARD #02</text>
   <rect x="330" y="20" width="66" height="22" rx="11" fill="#0f293a" stroke="#22d3ee" stroke-width="1"/>
   <text x="363" y="34.5" text-anchor="middle" fill="#67e8f9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700">LIVE ↗</text>
-  <text x="26" y="66" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">ledgermind</text>
+  <text x="26" y="66" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="800">Ledgermind</text>
   <text x="26" y="92" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Live app at ledgermind-chi.vercel.app.</text>
   <text x="26" y="112" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5"></text>
 

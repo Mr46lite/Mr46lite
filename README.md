@@ -16,8 +16,8 @@
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/ledgermind">
-        <img src="./assets/card-02.svg" alt="Card #02 — ledgermind" width="100%" />
+      <a href="https://github.com/Mr46lite/Ledgermind">
+        <img src="./assets/card-02.svg" alt="Card #02 — Ledgermind" width="100%" />
       </a>
     </td>
   </tr>
