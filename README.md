@@ -23,13 +23,13 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/Code">
-        <img src="./assets/card-03.svg" alt="Card #03 — Code" width="100%" />
+      <a href="https://github.com/Mr46lite/QuatFlight">
+        <img src="./assets/card-03.svg" alt="Card #03 — QuatFlight" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/Code">
-        <img src="./assets/card-04.svg" alt="Card #04 — Code" width="100%" />
+      <a href="https://github.com/Mr46lite/QuatFlight">
+        <img src="./assets/card-04.svg" alt="Card #04 — QuatFlight" width="100%" />
       </a>
     </td>
   </tr>
