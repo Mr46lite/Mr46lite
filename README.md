@@ -23,8 +23,8 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Mr46lite/QuatFlight">
-        <img src="./assets/card-03.svg" alt="Card #03 — QuatFlight" width="100%" />
+      <a href="https://github.com/Mr46lite/AERO-DRIFT">
+        <img src="./assets/card-03.svg" alt="Card #03 — AERO-DRIFT" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
